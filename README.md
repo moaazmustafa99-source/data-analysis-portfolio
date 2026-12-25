@@ -12,3 +12,5 @@ Compared ad performance across countries using [PivotTables / formulas / charts:
 
 **File:** `"D:\ads for ai hossam\ggg.xlsx"`
 "D:\ads for ai hossam\ggg.xlsx"
+##dash bord ##
+"D:\CV\ggg (version 1) (Recovered).xlsx"
