@@ -7,11 +7,10 @@ Explores ad performance by country, platform, campaign type and industry.
 
 **Metrics:** ad spend, revenue, CPC, CPA, CTR, ROAS, ROI
 
-- - [Excel workbook](ads-performance-excel/ads-performance-analysis.xlsx)
-- [Python notebook]([ads python.html](https://github.com/user-attachments/files/36849367/ads.python.html)
-)
+- ([ADS excel.xlsx](https://github.com/user-attachments/files/36849386/ADS.excel.xlsx)
+- [Python notebook](https://github.com/user-attachments/files/36849367/ads.python.html)
 
-## 2. New York Real Estate Dashboard (Power BI)
+## 2.  Real Estate Dashboard (Power BI)
 Explores properties listed for sale by price, type, area and broker.
 
 - [Power BI file](real-estate-power-bi/real-estate-dashboard.pbix)
@@ -19,7 +18,7 @@ Explores properties listed for sale by price, type, area and broker.
 ## 3. IMDB Movies Analysis (Python)
 Exploratory analysis of 1,000 movies: genres, ratings, revenue and runtime.
 
-- [Python notebook[](movies-analysis-python/imdb-movies-analysis.ipynb](https://github.com/moaazmustafa99-source/data-analysis-portfolio/raw/refs/heads/main/Movies%20projects.html))
+- [Python notebook[](m(https://github.com/moaazmustafa99-source/data-analysis-portfolio/raw/refs/heads/main/Movies%20projects.html))
 
 ## 4. HR Analytics Dashboard (Power BI)
 Covers employees, performance, recruitment and terminations.
