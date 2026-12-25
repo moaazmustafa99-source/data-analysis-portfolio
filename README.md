@@ -1,16 +1,26 @@
-## Excel analysis (country level)
+# Data Analysis Portfolio
 
-Compared ad performance across countries using [PivotTables / formulas / charts: write only what you actually used].
+Data analysis projects built with Excel, Python and Power BI.
 
-**Metrics:** ad spend, revenue, CPC, CTR, ROAS, ROI
+## 1. Global Ads Performance Analysis (Excel & Python)
+Explores ad performance by country, platform, campaign type and industry.
 
-**Findings**
-- The US had the highest ad spend but among the lowest revenue.
-- The UAE had the highest revenue and ROAS.
-- CTR differences between countries were small (about 3.7% to 4.0%).
-- Recommendation: shift budget from the US toward the UAE and Australia.
+**Metrics:** ad spend, revenue, CPC, CPA, CTR, ROAS, ROI
 
-**File:** `"D:\ads for ai hossam\ggg.xlsx"`
-"D:\ads for ai hossam\ggg.xlsx"
-##dash bord ##
-"D:\CV\ggg (version 1) (Recovered).xlsx"
+- [Excel workbook](ads-performance-excel/ads-performance-analysis.xlsx)
+- [Python notebook](ads-performance-excel/ads-performance-analysis.ipynb)
+
+## 2. New York Real Estate Dashboard (Power BI)
+Explores properties listed for sale by price, type, area and broker.
+
+- [Power BI file](real-estate-power-bi/real-estate-dashboard.pbix)
+
+## 3. IMDB Movies Analysis (Python)
+Exploratory analysis of 1,000 movies: genres, ratings, revenue and runtime.
+
+- [Python notebook](movies-analysis-python/imdb-movies-analysis.ipynb)
+
+## 4. HR Analytics Dashboard (Power BI)
+Covers employees, performance, recruitment and terminations.
+
+- [Power BI file](hr-analytics-power-bi/hr-analytics-dashboard.pbix)
