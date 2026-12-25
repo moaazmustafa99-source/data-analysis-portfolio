@@ -18,7 +18,7 @@ Explores properties listed for sale by price, type, area and broker.
 ## 3. IMDB Movies Analysis (Python)
 Exploratory analysis of 1,000 movies: genres, ratings, revenue and runtime.
 
-- [Python notebook](movies-analysis-python/imdb-movies-analysis.ipynb)
+- [Python notebook[](movies-analysis-python/imdb-movies-analysis.ipynb](https://github.com/moaazmustafa99-source/data-analysis-portfolio/raw/refs/heads/main/Movies%20projects.html))
 
 ## 4. HR Analytics Dashboard (Power BI)
 Covers employees, performance, recruitment and terminations.
