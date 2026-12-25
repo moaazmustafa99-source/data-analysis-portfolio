@@ -8,7 +8,8 @@ Explores ad performance by country, platform, campaign type and industry.
 **Metrics:** ad spend, revenue, CPC, CPA, CTR, ROAS, ROI
 
 - - [Excel workbook](ads-performance-excel/ads-performance-analysis.xlsx)
-- [Python notebook](ads-performance-excel/ads-performance-analysis.ipynb)
+- [Python notebook]([ads python.html](https://github.com/user-attachments/files/36849367/ads.python.html)
+)
 
 ## 2. New York Real Estate Dashboard (Power BI)
 Explores properties listed for sale by price, type, area and broker.
