@@ -11,3 +11,4 @@ Compared ad performance across countries using [PivotTables / formulas / charts:
 - Recommendation: shift budget from the US toward the UAE and Australia.
 
 **File:** `"D:\ads for ai hossam\ggg.xlsx"`
+"D:\ads for ai hossam\ggg.xlsx"
